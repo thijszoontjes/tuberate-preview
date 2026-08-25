@@ -11,7 +11,7 @@
   <body>
     <header class="shell nav">
       <a class="brand" href="#top"><span class="play"></span>TubeRate</a>
-      <nav><span class="preview-label">Preview mode</span><button class="button small" data-action="login">Log in</button></nav>
+      <nav><span class="preview-label">Browser preview</span></nav>
     </header>
 
     <main id="top">
@@ -29,14 +29,14 @@
       <section class="shell section" id="top-rated">
         <div class="section-head"><div><h2>Most rated this week</h2><p>Videos getting the most community attention.</p></div></div>
         <div class="top-grid">
-          <button class="video-card" data-demo="dQw4w9WgXcQ"><div class="thumb"><img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Preview thumbnail" /><span class="score-pill">★ 8.8</span></div><div class="card-body"><div class="card-title">A great video deserves a great review page</div><div class="card-meta">TubeRate preview</div></div></button>
+          <button class="video-card" data-demo="dQw4w9WgXcQ"><div class="thumb"><img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Preview thumbnail" /><span class="score-pill">★ —</span></div><div class="card-body"><div class="card-title">Open a YouTube video preview</div><div class="card-meta">No shared ratings yet</div></div></button>
           <button class="video-card muted-card" data-action="notice"><div class="thumb placeholder-thumb"><span>More community picks coming soon</span></div><div class="card-body"><div class="card-title">Rate a YouTube link to add a new video</div><div class="card-meta">Preview mode</div></div></button>
         </div>
       </section>
 
       <section id="review" class="shell review-page" hidden>
-        <div class="video-header"><div class="main-thumb"><img id="review-thumb" src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Video preview" /></div><div><p class="video-kicker">YouTube video</p><h2 id="review-title">A great video deserves a great review page</h2><p class="channel">by TubeRate preview</p><div class="rating-box"><strong>—</strong><span><span class="stars">★★★★★</span><br />No community ratings yet</span></div><div class="info-grid"><div class="info"><b>03:33</b>Duration</div><div class="info"><b>1.2M</b>Views</div><div class="info"><b>Jan 2024</b>Published</div></div></div></div>
-        <div class="review-layout"><div><h2>Community reviews</h2><div class="empty">No reviews yet. Be the first person to rate it.</div></div><aside><div class="sidebar-card"><h3>Quick rating</h3><p>Choose a score to try the interaction.</p><div id="score-picker" class="score-picker" aria-label="Rating from one to ten"></div><button id="submit-score" class="button" disabled>Submit rating</button><p id="score-message" class="form-status" hidden></p></div><div class="sidebar-card"><h3>Watch on YouTube</h3><p>Ratings are independent community opinions.</p><a id="watch-link" class="button-outline" target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Open YouTube ↗</a></div></aside></div>
+        <a class="back-link" href="#top">← Go back to homepage</a><div class="video-header"><div class="main-thumb"><img id="review-thumb" src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Video preview" /></div><div><p id="review-kind" class="video-kicker">YouTube video</p><h2 id="review-title">Video preview</h2><p id="review-channel" class="channel">YouTube</p><div class="rating-box"><strong>—</strong><span><span class="stars">★★★★★</span><br />No community ratings yet</span></div><div class="info-grid"><div class="info"><b>Not available</b>Duration</div><div class="info"><b>Not available</b>Views</div><div class="info"><b>Not available</b>Likes</div><div class="info"><b>Not available</b>Dislikes</div><div class="info"><b>Not available</b>Published</div></div></div></div>
+        <div class="review-layout"><div><h2>Community reviews</h2><div class="empty">No written reviews yet. Be the first person to rate it.</div></div><aside><div class="sidebar-card"><h3>Rate this preview</h3><p>No account needed. Your score is saved in this browser.</p><div class="score-control"><div class="score-control-head"><span>Your score</span><strong id="score-value">—<small>/ 10</small></strong></div><input id="score-slider" class="score-slider" type="range" min="1" max="10" step="0.1" value="1" /><div class="score-scale"><span>1 · Not for me</span><span>5</span><span>10 · Must watch</span></div><label class="score-number-field">Or enter a score<input id="score-number" type="text" inputmode="decimal" placeholder="7,8" /></label></div><button id="submit-score" class="button" disabled>Save rating</button><p id="score-message" class="form-status" hidden></p></div><div class="sidebar-card"><h3>Watch on YouTube</h3><p>Ratings are independent community opinions.</p><a id="watch-link" class="button-outline" target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Open YouTube ↗</a></div></aside></div>
       </section>
     </main>
 
