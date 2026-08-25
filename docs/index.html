@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>TubeRate — Community ratings for YouTube</title>
+    <meta name="description" content="Find out whether a YouTube video is worth your time." />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="shell nav">
+      <a class="brand" href="#top"><span class="play"></span>TubeRate</a>
+      <nav><span class="preview-label">Preview mode</span><button class="button small" data-action="login">Log in</button></nav>
+    </header>
+
+    <main id="top">
+      <section class="hero"><div class="shell hero-inner">
+        <p class="eyebrow">The community&apos;s YouTube shortlist</p>
+        <h1>Know if it&apos;s worth watching.</h1>
+        <form id="lookup" class="url-form">
+          <input id="youtube-url" type="url" required placeholder="Paste a YouTube video or channel link" aria-label="YouTube link" />
+          <button class="button" type="submit">View ratings</button>
+        </form>
+        <p id="notice" class="notice" hidden></p>
+        <div class="trust"><span>Community-driven</span><span>One score per person</span><span>Free to use</span></div>
+      </div></section>
+
+      <section class="shell section" id="top-rated">
+        <div class="section-head"><div><h2>Most rated this week</h2><p>Videos getting the most community attention.</p></div></div>
+        <div class="top-grid">
+          <button class="video-card" data-demo="dQw4w9WgXcQ"><div class="thumb"><img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Preview thumbnail" /><span class="score-pill">★ 8.8</span></div><div class="card-body"><div class="card-title">A great video deserves a great review page</div><div class="card-meta">TubeRate preview</div></div></button>
+          <button class="video-card muted-card" data-action="notice"><div class="thumb placeholder-thumb"><span>More community picks coming soon</span></div><div class="card-body"><div class="card-title">Rate a YouTube link to add a new video</div><div class="card-meta">Preview mode</div></div></button>
+        </div>
+      </section>
+
+      <section id="review" class="shell review-page" hidden>
+        <div class="video-header"><div class="main-thumb"><img id="review-thumb" src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" alt="Video preview" /></div><div><p class="video-kicker">YouTube video</p><h2 id="review-title">A great video deserves a great review page</h2><p class="channel">by TubeRate preview</p><div class="rating-box"><strong>—</strong><span><span class="stars">★★★★★</span><br />No community ratings yet</span></div><div class="info-grid"><div class="info"><b>03:33</b>Duration</div><div class="info"><b>1.2M</b>Views</div><div class="info"><b>Jan 2024</b>Published</div></div></div></div>
+        <div class="review-layout"><div><h2>Community reviews</h2><div class="empty">No reviews yet. Be the first person to rate it.</div></div><aside><div class="sidebar-card"><h3>Quick rating</h3><p>Choose a score to try the interaction.</p><div id="score-picker" class="score-picker" aria-label="Rating from one to ten"></div><button id="submit-score" class="button" disabled>Submit rating</button><p id="score-message" class="form-status" hidden></p></div><div class="sidebar-card"><h3>Watch on YouTube</h3><p>Ratings are independent community opinions.</p><a id="watch-link" class="button-outline" target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Open YouTube ↗</a></div></aside></div>
+      </section>
+    </main>
+
+    <footer class="shell footer"><span>© 2026 TubeRate</span><span>Community ratings for YouTube videos. Not affiliated with YouTube.</span></footer>
+    <script src="./app.js"></script>
+  </body>
+</html>
